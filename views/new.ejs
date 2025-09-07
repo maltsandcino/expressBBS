@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <header>
+        <h1 class="center">Odin BBS</h1>
+        <p class="center small">Read the latest posts, or say something yourself...<span class="cursor-blink">|</span class></p>
+    </header>
+    <section class="index">
+    <div class="formHolder">
+    <form action="/new" method="POST">
+        <div class="row">
+            <label for="userName">Username: </label>
+            <input type="text" name="userName" id="userName">
+        </div>
+        <div class="row">
+            <label for="message">Message:</label>
+            <textarea cols="50" rows="5" name="message" id="message"></textarea>
+        </div>
+        <div class="buttons">
+            <button type="reset">Clear Fields</button>
+        <button type="submit">Post Message</button>
+        </div>
+    </form>
+    </div>
+    </section>
+
+        
+</body>
+</html>
